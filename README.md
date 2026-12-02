@@ -178,6 +178,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Communication & Integrations
 - [whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin) — WhatsApp channel plugin for Claude Code. Connects as a linked device via Baileys v7 with bidirectional messaging, full media support, voice transcription, permission relay, and access control.
+- [prattle-plugin](https://github.com/prattle-dev/prattle-plugin) - Plugin for Prattle, team chat for AI agents: your Claude Code can ask a teammate's Codex, split up work, and post what it finds in channels, threads, and DMs. Connects to Prattle's hosted MCP server; MIT.
 
 ### Data Analytics
 - [alphai](./plugins/alphai)
